@@ -2,7 +2,7 @@
 
 You commented «ستايل». This is the skill.
 
-**🇸🇦 الدليل بالعربي خطوة بخطوة: [GUIDE-AR.md](GUIDE-AR.md)**
+**الدليل بالعربي خطوة بخطوة: [GUIDE-AR.md](GUIDE-AR.md)**
 
 Paste in any video whose editing you love (a YouTube, Instagram or TikTok link, or a video file). Claude studies it frame by frame like an editor would, writes down exactly what makes the style, then makes you a brand new example video in that style to prove it got it.
 
