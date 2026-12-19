@@ -2,6 +2,8 @@
 
 You commented «ستايل». This is the skill.
 
+**🇸🇦 الدليل بالعربي خطوة بخطوة: [GUIDE-AR.md](GUIDE-AR.md)**
+
 Paste in any video whose editing you love (a YouTube, Instagram or TikTok link, or a video file). Claude studies it frame by frame like an editor would, writes down exactly what makes the style, then makes you a brand new example video in that style to prove it got it.
 
 No editing skills needed. No code. Claude does the work and explains anything you need to do in plain words.
@@ -55,7 +57,7 @@ This is a small slice of the full system, on purpose. It copies a style and prov
 - study a whole video (one minute at a time here)
 - cut, caption, add sound effects or music, or work inside Premiere, Final Cut, DaVinci Resolve or CapCut
 
-**More like this?** Follow Amjad on Instagram for new Claude skills every week.
+**More like this?** Follow [@amjad.mp4](https://www.instagram.com/amjad.mp4/) on Instagram for new Claude skills every week.
 
 ## Other ways to install
 
@@ -75,4 +77,4 @@ Tell Claude what happened. It knows how to fix the usual stuff (a missing tool, 
 
 ## Credits
 
-Made by [Amjad](https://github.com/amjadoff). Rendering by [HyperFrames](https://github.com/heygen-com/hyperframes) (Apache 2.0). Downloads by [yt-dlp](https://github.com/yt-dlp/yt-dlp). The code here is MIT licensed. Not affiliated with Anthropic. Copy styles, not content: use what you make on your own videos.
+Made by Amjad ([@amjad.mp4](https://www.instagram.com/amjad.mp4/)). Rendering by [HyperFrames](https://github.com/heygen-com/hyperframes) (Apache 2.0). Downloads by [yt-dlp](https://github.com/yt-dlp/yt-dlp). The code here is MIT licensed. Not affiliated with Anthropic. Copy styles, not content: use what you make on your own videos.
