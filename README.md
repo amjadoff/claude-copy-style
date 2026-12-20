@@ -17,7 +17,7 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg?style=flat" alt="MIT license"></a>
   <img src="https://img.shields.io/badge/macOS%20%C2%B7%20Windows%20%C2%B7%20Linux-supported-22D3EE?style=flat" alt="macOS, Windows and Linux">
   <img src="https://img.shields.io/badge/price-free-brightgreen?style=flat" alt="Free">
-  <a href="GUIDE-AR.md"><img src="https://img.shields.io/badge/%D8%A7%D9%84%D8%AF%D9%84%D9%8A%D9%84-%D8%A8%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A-A5B4FC?style=flat" alt="Arabic guide"></a>
+  <a href="GUIDE-AR.md"><img src="https://img.shields.io/badge/guide-Arabic-A5B4FC?style=flat" alt="Arabic guide"></a>
   <a href="https://www.instagram.com/amjad.mp4/"><img src="https://img.shields.io/badge/follow-@amjad.mp4-E4405F?style=flat&logo=instagram&logoColor=white" alt="Follow @amjad.mp4 on Instagram"></a>
 </p>
 
