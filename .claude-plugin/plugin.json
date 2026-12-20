@@ -1,0 +1,25 @@
+{
+  "name": "copy-style",
+  "displayName": "Copy Style",
+  "version": "1.1.0",
+  "description": "Copy any video's editing style: Claude reads the video frame by frame, writes a one-page style card (colours, type, motion, rhythm, signature moves) and renders a brand new example video in that style. Arabic guide included.",
+  "author": {
+    "name": "Amjad Rashid",
+    "url": "https://github.com/amjadoff"
+  },
+  "homepage": "https://github.com/amjadoff/claude-copy-style",
+  "repository": "https://github.com/amjadoff/claude-copy-style",
+  "license": "MIT",
+  "keywords": [
+    "video",
+    "editing",
+    "style",
+    "motion-graphics",
+    "content-creation",
+    "arabic"
+  ],
+  "skills": [
+    "./.claude/skills/"
+  ],
+  "icon": "./.claude-plugin/icon.png"
+}

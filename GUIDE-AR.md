@@ -1,4 +1,6 @@
-<p align="center"><img src=".github/assets/banner.png" alt="Copy Style" width="100%"></p>
+<p align="center"><img src=".github/assets/hero.png" alt="Copy Style: انسخ ستايل أي فيديو بيعجبك" width="100%"></p>
+
+<div dir="rtl">
 
 # انسخ ستايل مونتاج أي فيديو مع Claude: الدليل بالعربي
 
@@ -22,7 +24,16 @@
 
 ## الجزء الثاني: التعليمة اللي بتعطيها لـ Claude
 
-**أول مرة (التثبيت):** افتح Claude Code والصق هذا:
+**أول مرة (التثبيت)، الطريقة الأسهل:** ضيف متجر أدواتي مرة وحدة، وكل تحديث بيوصلك لحاله:
+
+- **من claude.ai أو تطبيق Claude:** Customize ← Plugins ← Add ← Add marketplace ← الصق `amjadoff/ai-creator-toolkit` ← ضيف **Copy Style** ← شغّل **Sync automatically**.
+- **أو جوّا Claude Code:** الصق هذا السطر:
+
+```
+/plugin install copy-style --marketplace amjadoff/ai-creator-toolkit
+```
+
+**أو الطريقة القديمة (بدون المتجر):** افتح Claude Code والصق هذا:
 
 ```
 Install the copy style skill from https://github.com/amjadoff/claude-copy-style for me, then check my computer is ready. Ask me before copying anything into my skills folder.
@@ -79,3 +90,5 @@ Copy this style: https://www.youtube.com/watch?v=XXXX. Make the example vertical
 ---
 
 تابع [@amjad.mp4](https://www.instagram.com/amjad.mp4/) لسكيلات Claude جديدة كل أسبوع.
+
+</div>

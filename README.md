@@ -1,178 +1,213 @@
+<div dir="rtl">
+
+<p align="center"><img src=".github/assets/hero.png" alt="Copy Style: انسخ ستايل أي فيديو بيعجبك. Claude بيقرا الفيديو لقطة لقطة، بيكتبلك كرت الستايل، وبيعملك فيديو جديد بنفس الشكل" width="100%"></p>
+
+<p align="center"><b>شفت ريل مونتاجه عجبك؟ عطيه لـ Claude… وخود كرت الستايل وفيديو جديد بنفس الشكل.</b><br>
+الألوان بأكوادها، الخط، الحركة، وسرعة القص بالأرقام. وبعدين فيديو جديد بموضوعك انت.</p>
+
+<p align="center"><a href="#start"><img src=".github/assets/btn-start.png" alt="ابدأ هنا: ثبّتها بدقيقة" width="420"></a><br>
+<sub>مجاني · بالعربي · ما بتحتاج خبرة مونتاج ولا برمجة</sub></p>
+
 <p align="center">
-  <img src=".github/assets/banner.png" alt="Copy any video's editing style with Claude: paste a video, get its style card, get a brand new video in that look" width="100%">
+  <a href="#start">ابدأ هنا</a> ·
+  <a href="#demo">مثال حقيقي</a> ·
+  <a href="#say">شو بتقلّه</a> ·
+  <a href="#faq">أسئلة</a> ·
+  <a href="GUIDE-AR.md">الدليل الكامل</a> ·
+  <a href="#english">English</a>
 </p>
 
-<p align="center"><b>Paste a video you love. Get its style card. Get a brand new video in that look.</b></p>
-
 <p align="center">
-  <a href="#quick-start">Quick start</a> ·
-  <a href="#how-it-works">How it works</a> ·
-  <a href="#faq">FAQ</a> ·
-  <a href="GUIDE-AR.md">الدليل بالعربي</a> ·
-  <a href="https://www.instagram.com/amjad.mp4/">Instagram</a>
-</p>
-
-<p align="center">
-  <a href="#quick-start"><img src="https://img.shields.io/badge/Claude%20Code-skill-D97757?style=flat" alt="Claude Code skill"></a>
+  <a href="https://github.com/amjadoff/ai-creator-toolkit"><img src="https://img.shields.io/badge/plugin-AI%20Creator%20Toolkit-4DA3FF?style=flat" alt="AI Creator Toolkit plugin"></a>
+  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/version-1.1.0-8B5CF6?style=flat" alt="Version 1.1.0"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg?style=flat" alt="MIT license"></a>
-  <img src="https://img.shields.io/badge/macOS%20%C2%B7%20Windows%20%C2%B7%20Linux-supported-22D3EE?style=flat" alt="macOS, Windows and Linux">
-  <img src="https://img.shields.io/badge/price-free-brightgreen?style=flat" alt="Free">
-  <a href="GUIDE-AR.md"><img src="https://img.shields.io/badge/guide-Arabic-A5B4FC?style=flat" alt="Arabic guide"></a>
-  <a href="https://www.instagram.com/amjad.mp4/"><img src="https://img.shields.io/badge/follow-@amjad.mp4-E4405F?style=flat&logo=instagram&logoColor=white" alt="Follow @amjad.mp4 on Instagram"></a>
+  <img src="https://img.shields.io/badge/macOS%20%C2%B7%20Windows%20%C2%B7%20Linux-supported-4DA3FF?style=flat" alt="macOS, Windows, Linux">
+  <a href="https://www.instagram.com/amjad.mp4/"><img src="https://img.shields.io/badge/follow-@amjad.mp4-E4405F?style=flat&logo=instagram&logoColor=white" alt="Follow @amjad.mp4"></a>
 </p>
 
-> [!TIP]
-> **جاي من انستغرام؟** أهلاً فيك 👋 الدليل بالعربي خطوة بخطوة هون: **[GUIDE-AR.md](GUIDE-AR.md)**
+---
 
-You found a reel, a YouTube video or a TikTok whose editing you love, and you want your videos to look like that. **Copy Style** is a skill for Claude Code that does exactly that: Claude studies the video frame by frame like an editor would, writes down what makes the style, with real numbers, then builds a brand new example video in that style to prove it got it.
+<a id="demo"></a>
 
-No editing skills. No code. Claude does the work and tells you anything you need to do in plain words.
+## 🎬 مثال حقيقي: ريل من حسابي ← كرت الستايل ← فيديو جديد
 
-## Features
+<p align="center"><img src=".github/assets/demo.gif" width="100%" alt="يمين: ريل من حساب amjad.mp4. بالنص: كرت الستايل اللي كتبه Claude. يسار: فيديو جديد بنفس الستايل عن موضوع تاني"></p>
 
-- 🎨 **Exact colours.** The real palette, pulled from the video as hex codes you can reuse anywhere.
-- 🔤 **Type and layout.** The fonts, sizes and where everything sits on screen.
-- 🎞️ **Motion you can measure.** How things come in and go out, read at 12 stills a second so the speed is counted, not guessed.
-- ⏱️ **Cut rhythm.** How often it cuts, and where the beats land.
-- ✨ **Signature moves.** Up to three tricks that make this editor's style theirs.
-- 🎬 **A brand new example.** Up to 20 seconds, new words and new graphics in that style. Your topic, their look.
-- 🔒 **Stays on your computer.** Nothing gets uploaded, and the example never reuses the original's footage, words, logos or people.
+<p align="center"><sub>هذا مو تصميم: السكيل نفسها شغّلناها على ريل من حسابي، وطلّعت <a href="examples/neon-studio-drift/style-card.md">كرت الستايل</a> و<a href="examples/neon-studio-drift/example.mp4">الفيديو الجديد</a> (15 ثانية، موضوعه مختلف تماماً).</sub></p>
 
-## Quick start
+---
 
-**1. Open Claude Code** (the Code tab in the Claude desktop app, or `claude` in a terminal) and paste:
+## ✨ شو بتعطيك
 
-```text
-Install the copy style skill from https://github.com/amjadoff/claude-copy-style for me, then check my computer is ready.
+- 🎨 **الألوان بأكوادها:** الألوان الحقيقية من الفيديو، كـ hex codes تستعملها بأي مكان
+- 🔤 **الخط والمساحات:** نوع الخط، الأحجام، ووين كل شي قاعد بالشاشة
+- 🎞️ **الحركة بالأرقام:** كيف الأشياء بتدخل وبتطلع، مقروءة 12 صورة بالثانية، يعني السرعة محسوبة مو تخمين
+- ⏱️ **إيقاع القص:** كل قديش في قطعة، ووين بتنزل الضربات
+- ✨ **الحركات المميزة:** لحد 3 حركات بتخلّي المونتاج معروف إنه لهالشخص
+- 🎬 **فيديو جديد كمثال:** لحد 20 ثانية، كلام جديد وموضوعك انت، بنفس الشكل
+- 🔒 **كله على جهازك:** ما في شي بينرفع، والمثال ما بياخد ولا لقطة ولا كلمة من الفيديو الأصلي
+
+---
+
+<a id="start"></a>
+
+## 🚀 ابدأ هنا: 3 خطوات
+
+<p align="center"><img src=".github/assets/start-steps.png" width="100%" alt="1 ضيف المتجر amjadoff/ai-creator-toolkit من claude.ai. 2 ضيف Copy Style وشغّل التحديث التلقائي. 3 عطي Claude فيديو بيعجبك"></p>
+
+### 1️⃣ ضيف المتجر: مرة وحدة بس
+
+**من claude.ai أو تطبيق Claude:** Customize ← Plugins ← Add ← **Add marketplace**، والصق هذا:
+
+<div dir="ltr">
+
+```
+amjadoff/ai-creator-toolkit
 ```
 
-Claude downloads it, checks your computer, and walks you through anything missing (about 5 minutes, once).
+</div>
 
-**2. Give it a video:**
+### 2️⃣ ضيف Copy Style
 
-```text
-Copy this style: https://www.youtube.com/watch?v=...
+بيطلعلك **Copy Style** بالقائمة، ضيفه. وشغّل **Sync automatically** حتى كل تحديث يوصلك لحاله.
+
+**بتستعمل Claude Code بالـ Terminal؟** سطر واحد بيعمل الخطوتين:
+
+<div dir="ltr">
+
+```
+/plugin install copy-style --marketplace amjadoff/ai-creator-toolkit
 ```
 
-Or drag a video file into the chat and say *"copy this style"*. Claude asks what the example should be about, then gets to work. Give it 15 to 30 minutes.
+</div>
 
-**3. Get your two files:**
+### 3️⃣ عطيه فيديو بيعجبك
 
-| File | What it is |
+افتح **Claude Code** أو **Cowork** على الكمبيوتر، الصق رابط الريل (أو اسحب ملف الفيديو) واكتب:
+
+> **انسخ ستايل هالفيديو**
+
+أول مرة بيفحص جهازك وبيمشّيك بالتثبيت (حوالي 5 دقايق، مرة وحدة). بعدها كل فيديو بياخد 15 لـ 30 دقيقة.
+
+> [!NOTE]
+> التثبيت بيصير من أي مكان، بس قراءة الفيديو وصناعة المثال بيحتاجوا كمبيوتر (Mac أو Windows أو Linux)، لأنه بيشتغل بأدوات فيديو على جهازك.
+
+---
+
+<a id="say"></a>
+
+## 🗣️ شو بتقلّه: كل شي بجملة
+
+| اكتب | شو بيصير |
 | --- | --- |
-| `style-card.md` | One page naming the style: colours, fonts, motion, rhythm, layout and signature moves |
-| `renders/example.mp4` | A brand new video of up to 20 seconds, made in that style |
+| **«انسخ ستايل هالفيديو: الرابط»** | بيدرس الفيديو، بيكتب كرت الستايل، وبيعمل المثال |
+| **«ادرس من 0:30 لـ 1:20»** | بيدرس هالجزء بدل أول دقيقة |
+| **«خلّي المثال عن مطعمي»** | بيعمل الفيديو الجديد عن موضوعك |
+| **«استعمل ألواني: ‎#111111 و ‎#F5C518»** | بيعيد المثال بألوان براندك |
+| **«أسرع» · «كبّر الكلام»** | بيعدّل المثال وبيرندره من جديد |
 
-## How it works
+---
 
-<p align="center">
-  <img src=".github/assets/how-it-works.png" alt="1. Paste a video. 2. Claude reads the style frame by frame. 3. Get a brand new video in that look." width="100%">
-</p>
+## 🧠 شلون بيشتغل
 
-1. **Brings the video in.** Downloads the link (or reads your file) and takes up to one minute of it, the first minute unless you name a part.
-2. **Reads it frame by frame.** Claude can't watch video, so it reads it as sheets of stills: one every second first, then 12 a second through each moment that matters. It measures the cuts and pulls the real colours.
-3. **Writes the style card.** The look, the motion, the rhythm, the layout and up to three signature moves, with real numbers.
-4. **Builds the example from scratch** with [HyperFrames](https://github.com/heygen-com/hyperframes), a free open-source tool that turns web pages into video. It checks stills of its own work against the original before it renders the MP4.
+1. **بيجيب الفيديو:** بينزّل الرابط (أو بيقرا ملفك) وبياخد لحد دقيقة منه
+2. **بيقراه لقطة لقطة:** Claude ما بيشوف فيديو، فبيقراه صفحات صور: صورة كل ثانية أول شي، وبعدين 12 صورة بالثانية بكل لحظة مهمة. بيقيس القص وبيسحب الألوان الحقيقية
+3. **بيكتب كرت الستايل:** الشكل، الحركة، الإيقاع، الترتيب، ولحد 3 حركات مميزة، بأرقام حقيقية
+4. **بيبني المثال من الصفر** بـ [HyperFrames](https://github.com/heygen-com/hyperframes)، أداة مجانية مفتوحة المصدر بتحوّل صفحات الويب لفيديو. بيفحص صور من شغله قبل ما يرندر
 
-Want a tweak? Just say it: *"make the text bigger"*, *"use my brand colours"*, *"faster"*. Claude changes it and renders again.
+---
 
-## Requirements
+<a id="faq"></a>
 
-| You need | Notes |
-| --- | --- |
-| **Claude Code** | Comes with a paid Claude plan |
-| **A Mac, Windows PC or Linux** | Any recent computer |
-| **A video whose style you want** | A YouTube, Instagram or TikTok link, or a video file |
-| **Node.js, ffmpeg, yt-dlp** | Free tools. If they're missing, Claude installs them with you (yt-dlp only for links) |
-
-## Things to say
-
-| Say this | What happens |
-| --- | --- |
-| `Copy this style: <link>` | Studies the video and makes the style card and example |
-| `Copy the style from 0:30 to 1:20` | Studies that part instead of the first minute |
-| `Make the example about my coffee shop` | Uses your topic for the new video |
-| `Use my brand colours: #111111 and #F5C518` | Remakes the example with your colours |
-| `Faster cuts` / `bigger text` | Changes the example and renders again |
-
-## FAQ
+## ❓ أسئلة
 
 <details>
-<summary><b>Do I need to know video editing or code?</b></summary>
+<summary><b>لازم أعرف مونتاج أو برمجة؟</b></summary>
 <br>
-No. You paste a video and talk to Claude in normal words. It explains anything you need to do, one step at a time.
+لا. بتعطيه الفيديو وبتحكي معه عادي، وهو بيشرحلك أي شي لازم تعمله خطوة بخطوة.
 </details>
 
 <details>
-<summary><b>Will it edit my own videos?</b></summary>
+<summary><b>بيعدّل فيديوهاتي أنا؟</b></summary>
 <br>
-Not this free version. It copies a style and proves it with one new example video. It doesn't touch your footage.
+لا، هالنسخة المجانية بتنسخ الستايل وبتثبته بفيديو مثال جديد. ما بتلمس تصويرك.
 </details>
 
 <details>
-<summary><b>Is it copying someone else's video?</b></summary>
+<summary><b>هيك عم ننسخ شغل غيرنا؟</b></summary>
 <br>
-It copies the <b>style</b>, not the content. The example is built from scratch with new words and graphics, and never uses the original's footage, words, logos or people.
+بتنسخ <b>الستايل</b> مو المحتوى. المثال مبني من الصفر بكلام ورسومات جديدة، وما بياخد ولا لقطة ولا كلمة ولا لوغو ولا شخص من الفيديو الأصلي.
 </details>
 
 <details>
-<summary><b>An Instagram or TikTok link won't download.</b></summary>
+<summary><b>رابط انستغرام أو تيك توك ما نزل</b></summary>
 <br>
-Those sites sometimes block downloads. Save the video to your computer and drag the file into Claude Code instead.
+هالمواقع أحياناً بتمنع التنزيل. نزّل الفيديو على جهازك (أو سجّل الشاشة) واسحب الملف لجوّا المحادثة.
 </details>
 
 <details>
-<summary><b>How long does it take?</b></summary>
+<summary><b>بكم؟</b></summary>
 <br>
-About 5 minutes of setup the first time. After that, 15 to 30 minutes per video.
+السكيل مجانية برخصة MIT. بتحتاج اشتراك Claude مدفوع لتستعمل Claude Code أو Cowork.
 </details>
 
 <details>
-<summary><b>Does it cost anything?</b></summary>
+<summary><b>شو اللي ما بتعمله هالنسخة؟</b></summary>
 <br>
-The skill is free and MIT licensed. You need a paid Claude plan to use Claude Code.
+ما بتعدّل فيديوهاتك ولا بتحط الستايل على تصويرك، ما بتحفظ الستايل كقالب لكل فيديو، بتدرس دقيقة وحدة بالمرة، وما بتقص ولا بتحط كابشن أو صوت أو موسيقى، ولا بتشتغل جوّا Premiere أو CapCut أو DaVinci.
 </details>
 
-## What this free version doesn't do
+---
 
-It copies a style and proves it with one example. It doesn't:
+## 🗒️ شو الجديد
 
-- edit your own videos or put the style on your footage
-- save the style as a preset that edits every video you make
-- study a whole video (one minute at a time here)
-- cut, caption, add sound effects or music, or work inside Premiere, Final Cut, DaVinci Resolve or CapCut
+**1.1.0:** صارت **بلقن** بمتجر [AI Creator Toolkit](https://github.com/amjadoff/ai-creator-toolkit): تثبّتها من claude.ai وتتحدّث لحالها · مثال حقيقي كامل بـ [`examples/`](examples/neon-studio-drift) · README بالعربي أول. [كل التغييرات ←](CHANGELOG.md)
 
-For more skills like this, follow **[@amjad.mp4](https://www.instagram.com/amjad.mp4/)** on Instagram. A new one every week.
+---
 
-## Other ways to install
+## 🎓 بدك تتعلّم تبني أدوات متلها؟
 
-- **Cloned this repo?** Open Claude Code inside the folder and the skill is ready. Paste a video.
-- **By hand:** copy `.claude/skills/copy-video-style` into `~/.claude/skills/` (on Windows: `C:\Users\<you>\.claude\skills\`). It's then there in every Claude Code session.
+أنا أمجد، مهندس ذكاء اصطناعي و Data Scientist، وبعلّم الناس يشتغلوا مع الذكاء الاصطناعي و Claude بالعربي، خطوة بخطوة.
+كل أداة بتنزل أول شي على انستغرام: تابع **[@amjad.mp4](https://www.instagram.com/amjad.mp4/)** و **[يوتيوب](https://www.youtube.com/@amjad-rashid)**، وكل أدواتي بمكان واحد: **[AI Creator Toolkit](https://github.com/amjadoff/ai-creator-toolkit)**.
 
-## Troubleshooting
+إذا فادتك، اعطيها ⭐ حتى توصل لناس أكتر.
 
-Tell Claude what happened. It knows how to fix the usual problems: a missing tool, a blocked download, a failed render. The full check it runs is:
+</div>
 
-```bash
-node style.mjs check
+---
+
+<a id="english"></a>
+
+<details>
+<summary><b>English</b></summary>
+
+### Copy any video's editing style with Claude
+
+Paste a video whose editing you love. Claude reads it frame by frame, writes a one-page **style card** (exact hex colours, type, motion timings, cut rhythm, up to three signature moves) and renders a **brand new example video** in that style: your topic, their look. Nothing is uploaded, and the example never reuses the original's footage, words, logos or people.
+
+**Install (Claude Code):**
+
 ```
+/plugin install copy-style --marketplace amjadoff/ai-creator-toolkit
+```
+
+Or on claude.ai: Customize → Plugins → Add → Add marketplace → `amjadoff/ai-creator-toolkit` → add **Copy Style**.
+
+**Use:** in Claude Code or Cowork on your computer, paste a link or drop a file and say *"copy this style"*. The first run checks your computer (Node.js, ffmpeg, optional yt-dlp) and walks you through anything missing. Each video takes 15–30 minutes.
+
+**Real example:** [`examples/neon-studio-drift`](examples/neon-studio-drift) holds the style card and the 15-second example the skill made from one of my reels.
+
+**Other ways to install:** clone this repo and open Claude Code inside it, or copy `.claude/skills/copy-video-style` into `~/.claude/skills/`.
+
+</details>
 
 ## For Claude: installing this skill
 
-1. Download this repo: `git clone --depth 1 https://github.com/amjadoff/claude-copy-style ~/claude-copy-style` (no git? download `https://github.com/amjadoff/claude-copy-style/archive/refs/heads/main.zip` and unzip it there).
-2. Copy `.claude/skills/copy-video-style` from it to the user's personal skills folder, `~/.claude/skills/copy-video-style`, so it works in every project. Ask first.
-3. Read `~/.claude/skills/copy-video-style/SKILL.md` and do its Step 1 (the setup check) right away, in this session.
-4. To update later: pull (or download) again and copy the folder over the old one.
+1. Preferred: ask first, then run `claude plugin install copy-style --marketplace amjadoff/ai-creator-toolkit` (Claude Code 2.1.292 or later; inside a session use `/plugin install copy-style --marketplace amjadoff/ai-creator-toolkit`).
+2. Without the plugin system: `git clone --depth 1 https://github.com/amjadoff/claude-copy-style ~/claude-copy-style` (no git? download `https://github.com/amjadoff/claude-copy-style/archive/refs/heads/main.zip` and unzip it there), then copy `.claude/skills/copy-video-style` to `~/.claude/skills/copy-video-style`. Ask first.
+3. Read the skill's `SKILL.md` and do its Step 1 (the setup check) right away, in this session.
+4. To update later: the plugin updates with its marketplace; a manual copy updates by pulling again and copying the folder over the old one.
 
-## Credits
+## Credits & license
 
-Made by **Amjad** ([@amjad.mp4](https://www.instagram.com/amjad.mp4/)). Rendering by [HyperFrames](https://github.com/heygen-com/hyperframes) (Apache 2.0). Downloads by [yt-dlp](https://github.com/yt-dlp/yt-dlp).
-
-## License
-
-[MIT](LICENSE). Not affiliated with Anthropic. Copy styles, not content: use what you make on your own videos.
-
-<p align="center">
-  <br>
-  If this helped you, give it a ⭐ so more creators find it.
-</p>
+Made by **Amjad Rashid** ([@amjad.mp4](https://www.instagram.com/amjad.mp4/)). Rendering by [HyperFrames](https://github.com/heygen-com/hyperframes) (Apache 2.0). Downloads by [yt-dlp](https://github.com/yt-dlp/yt-dlp). [MIT](LICENSE). Not affiliated with Anthropic. Copy styles, not content: use what you make on your own videos.
