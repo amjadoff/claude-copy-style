@@ -1,3 +1,5 @@
+<p align="center"><img src=".github/assets/banner.png" alt="Copy Style" width="100%"></p>
+
 # انسخ ستايل مونتاج أي فيديو مع Claude: الدليل بالعربي
 
 ## قبل ما تبلّش
