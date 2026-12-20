@@ -57,7 +57,7 @@
 
 ### 1️⃣ ضيف المتجر: مرة وحدة بس
 
-**من claude.ai أو تطبيق Claude:** Customize ← Plugins ← Add ← **Add marketplace**، والصق هذا:
+افتح **claude.ai** أو تطبيق Claude، ادخل على **Customize** ثم **Plugins**، اضغط **Add** ثم **Add marketplace**، والصق هذا:
 
 <div dir="ltr">
 
@@ -89,8 +89,7 @@ amjadoff/ai-creator-toolkit
 
 أول مرة بيفحص جهازك وبيمشّيك بالتثبيت (حوالي 5 دقايق، مرة وحدة). بعدها كل فيديو بياخد 15 لـ 30 دقيقة.
 
-> [!NOTE]
-> التثبيت بيصير من أي مكان، بس قراءة الفيديو وصناعة المثال بيحتاجوا كمبيوتر (Mac أو Windows أو Linux)، لأنه بيشتغل بأدوات فيديو على جهازك.
+> 💡 **ملاحظة:** التثبيت بيصير من أي مكان، بس قراءة الفيديو وصناعة المثال بيحتاجوا كمبيوتر (Mac أو Windows أو Linux)، لأنه بيشتغل بأدوات فيديو على جهازك.
 
 ---
 
@@ -168,7 +167,7 @@ amjadoff/ai-creator-toolkit
 ## 🎓 بدك تتعلّم تبني أدوات متلها؟
 
 أنا أمجد، مهندس ذكاء اصطناعي و Data Scientist، وبعلّم الناس يشتغلوا مع الذكاء الاصطناعي و Claude بالعربي، خطوة بخطوة.
-كل أداة بتنزل أول شي على انستغرام: تابع **[@amjad.mp4](https://www.instagram.com/amjad.mp4/)** و **[يوتيوب](https://www.youtube.com/@amjad-rashid)**، وكل أدواتي بمكان واحد: **[AI Creator Toolkit](https://github.com/amjadoff/ai-creator-toolkit)**.
+كل أداة بتنزل أول شي على انستغرام: تابع **[<span dir="ltr">@amjad.mp4</span>](https://www.instagram.com/amjad.mp4/)** و **[يوتيوب](https://www.youtube.com/@amjad-rashid)**، وكل أدواتي بمكان واحد: **[AI Creator Toolkit](https://github.com/amjadoff/ai-creator-toolkit)**.
 
 إذا فادتك، اعطيها ⭐ حتى توصل لناس أكتر.
 

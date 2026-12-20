@@ -26,7 +26,7 @@
 
 **أول مرة (التثبيت)، الطريقة الأسهل:** ضيف متجر أدواتي مرة وحدة، وكل تحديث بيوصلك لحاله:
 
-- **من claude.ai أو تطبيق Claude:** Customize ← Plugins ← Add ← Add marketplace ← الصق `amjadoff/ai-creator-toolkit` ← ضيف **Copy Style** ← شغّل **Sync automatically**.
+- **من claude.ai أو تطبيق Claude:** ادخل على **Customize** ثم **Plugins**، اضغط **Add** ثم **Add marketplace**، الصق `amjadoff/ai-creator-toolkit`، ضيف **Copy Style**، وشغّل **Sync automatically**.
 - **أو جوّا Claude Code:** الصق هذا السطر:
 
 ```
@@ -89,6 +89,6 @@ Copy this style: https://www.youtube.com/watch?v=XXXX. Make the example vertical
 
 ---
 
-تابع [@amjad.mp4](https://www.instagram.com/amjad.mp4/) لسكيلات Claude جديدة كل أسبوع.
+تابع [<span dir="ltr">@amjad.mp4</span>](https://www.instagram.com/amjad.mp4/) لسكيلات Claude جديدة كل أسبوع.
 
 </div>
