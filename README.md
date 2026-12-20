@@ -19,7 +19,7 @@
 
 <p align="center">
   <a href="https://github.com/amjadoff/ai-creator-toolkit"><img src="https://img.shields.io/badge/plugin-AI%20Creator%20Toolkit-2E8BEA?style=flat&labelColor=0E1626" alt="AI Creator Toolkit plugin"></a>
-  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/version-1.1.0-FFD84D?style=flat&labelColor=0E1626" alt="Version 1.1.0"></a>
+  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/version-1.1.1-FFD84D?style=flat&labelColor=0E1626" alt="Version 1.1.1"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-2E8BEA?style=flat&labelColor=0E1626" alt="MIT license"></a>
   <img src="https://img.shields.io/badge/macOS%20%C2%B7%20Windows%20%C2%B7%20Linux-supported-2E8BEA?style=flat&labelColor=0E1626" alt="macOS, Windows, Linux">
   <a href="https://www.instagram.com/amjad.mp4/"><img src="https://img.shields.io/badge/follow-@amjad.mp4-FFD84D?style=flat&logo=instagram&logoColor=FFD84D&labelColor=0E1626" alt="Follow @amjad.mp4"></a>
@@ -160,7 +160,9 @@ amjadoff/ai-creator-toolkit
 
 ## 🗒️ شو الجديد
 
-**1.1.0:** صارت **بلقن** بمتجر [AI Creator Toolkit](https://github.com/amjadoff/ai-creator-toolkit): تثبّتها من claude.ai وتتحدّث لحالها · مثال حقيقي كامل بـ [`examples/`](examples/brody-dark-world) · README بالعربي أول. [كل التغييرات ←](CHANGELOG.md)
+**1.1.1:** شكل جديد بألوان ريلزي (أزرق وأصفر) · مثال حقيقي جديد بـ [`examples/`](examples/brody-dark-world) · أيقونة جديدة للبلقن.
+
+**1.1.0:** صارت **بلقن** بمتجر [AI Creator Toolkit](https://github.com/amjadoff/ai-creator-toolkit): تثبّتها من claude.ai وتتحدّث لحالها · README بالعربي أول. [كل التغييرات ←](CHANGELOG.md)
 
 ---
 

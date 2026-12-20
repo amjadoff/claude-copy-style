@@ -1,7 +1,7 @@
 {
   "name": "copy-style",
   "displayName": "Copy Style",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Copy any video's editing style: Claude reads the video frame by frame, writes a one-page style card (colours, type, motion, rhythm, signature moves) and renders a brand new example video in that style. Arabic guide included.",
   "author": {
     "name": "Amjad Rashid",

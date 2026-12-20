@@ -2,9 +2,9 @@
 
 All notable changes to Copy Style. Versions follow [semantic versioning](https://semver.org).
 
-## Unreleased
+## 1.1.1 (2026-12-20)
 
-- **New look for this page** in the dark-blue and yellow style of my reels, with a new demo.
+- **New look** in the dark-blue and yellow style of my reels: page, demo and plugin icon.
 - **New real example** in [`examples/brody-dark-world`](examples/brody-dark-world): the style card and a 15-second example the skill made from one of my V2 reels. The neon example moved to the [v1.1.0 tag](https://github.com/amjadoff/claude-copy-style/tree/v1.1.0/examples/neon-studio-drift).
 
 ## 1.1.0 (2026-12-20)
