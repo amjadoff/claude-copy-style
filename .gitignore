@@ -1,5 +1,6 @@
 # videos, studies and renders never belong in this repo
 *.mp4
+!examples/*/example.mp4
 *.mov
 *.webm
 *.mkv

@@ -1,6 +1,6 @@
 <div dir="rtl">
 
-<p align="center"><img src=".github/assets/hero.png" alt="Copy Style: انسخ ستايل أي فيديو بيعجبك. Claude بيقرا الفيديو لقطة لقطة، بيكتبلك كرت الستايل، وبيعملك فيديو جديد بنفس الشكل" width="100%"></p>
+<p align="center"><img src=".github/assets/hero.jpg" alt="Copy Style: انسخ ستايل أي فيديو بيعجبك. Claude بيقرا الفيديو لقطة لقطة، بيكتبلك كرت الستايل، وبيعملك فيديو جديد بنفس الشكل" width="100%"></p>
 
 <p align="center"><b>شفت ريل مونتاجه عجبك؟ عطيه لـ Claude… وخود كرت الستايل وفيديو جديد بنفس الشكل.</b><br>
 الألوان بأكوادها، الخط، الحركة، وسرعة القص بالأرقام. وبعدين فيديو جديد بموضوعك انت.</p>
@@ -18,11 +18,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/amjadoff/ai-creator-toolkit"><img src="https://img.shields.io/badge/plugin-AI%20Creator%20Toolkit-4DA3FF?style=flat" alt="AI Creator Toolkit plugin"></a>
-  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/version-1.1.0-8B5CF6?style=flat" alt="Version 1.1.0"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg?style=flat" alt="MIT license"></a>
-  <img src="https://img.shields.io/badge/macOS%20%C2%B7%20Windows%20%C2%B7%20Linux-supported-4DA3FF?style=flat" alt="macOS, Windows, Linux">
-  <a href="https://www.instagram.com/amjad.mp4/"><img src="https://img.shields.io/badge/follow-@amjad.mp4-E4405F?style=flat&logo=instagram&logoColor=white" alt="Follow @amjad.mp4"></a>
+  <a href="https://github.com/amjadoff/ai-creator-toolkit"><img src="https://img.shields.io/badge/plugin-AI%20Creator%20Toolkit-2E8BEA?style=flat&labelColor=0E1626" alt="AI Creator Toolkit plugin"></a>
+  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/version-1.1.0-FFD84D?style=flat&labelColor=0E1626" alt="Version 1.1.0"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-2E8BEA?style=flat&labelColor=0E1626" alt="MIT license"></a>
+  <img src="https://img.shields.io/badge/macOS%20%C2%B7%20Windows%20%C2%B7%20Linux-supported-2E8BEA?style=flat&labelColor=0E1626" alt="macOS, Windows, Linux">
+  <a href="https://www.instagram.com/amjad.mp4/"><img src="https://img.shields.io/badge/follow-@amjad.mp4-FFD84D?style=flat&logo=instagram&logoColor=FFD84D&labelColor=0E1626" alt="Follow @amjad.mp4"></a>
 </p>
 
 ---
@@ -33,7 +33,7 @@
 
 <p align="center"><img src=".github/assets/demo.gif" width="100%" alt="يمين: ريل من حساب amjad.mp4. بالنص: كرت الستايل اللي كتبه Claude. يسار: فيديو جديد بنفس الستايل عن موضوع تاني"></p>
 
-<p align="center"><sub>هذا مو تصميم: السكيل نفسها شغّلناها على ريل من حسابي، وطلّعت <a href="examples/neon-studio-drift/style-card.md">كرت الستايل</a> و<a href="examples/neon-studio-drift/example.mp4">الفيديو الجديد</a> (15 ثانية، موضوعه مختلف تماماً).</sub></p>
+<p align="center"><sub>هذا مو تصميم: السكيل نفسها شغّلناها على ريل من حسابي، وطلّعت <a href="examples/brody-dark-world/style-card.md">كرت الستايل</a> و<a href="examples/brody-dark-world/example.mp4">الفيديو الجديد</a> (15 ثانية، موضوعه مختلف تماماً).</sub></p>
 
 ---
 
@@ -53,7 +53,7 @@
 
 ## 🚀 ابدأ هنا: 3 خطوات
 
-<p align="center"><img src=".github/assets/start-steps.png" width="100%" alt="1 ضيف المتجر amjadoff/ai-creator-toolkit من claude.ai. 2 ضيف Copy Style وشغّل التحديث التلقائي. 3 عطي Claude فيديو بيعجبك"></p>
+<p align="center"><img src=".github/assets/start-steps.jpg" width="100%" alt="1 ضيف المتجر amjadoff/ai-creator-toolkit من claude.ai. 2 ضيف Copy Style وشغّل التحديث التلقائي. 3 عطي Claude فيديو بيعجبك"></p>
 
 ### 1️⃣ ضيف المتجر: مرة وحدة بس
 
@@ -160,7 +160,7 @@ amjadoff/ai-creator-toolkit
 
 ## 🗒️ شو الجديد
 
-**1.1.0:** صارت **بلقن** بمتجر [AI Creator Toolkit](https://github.com/amjadoff/ai-creator-toolkit): تثبّتها من claude.ai وتتحدّث لحالها · مثال حقيقي كامل بـ [`examples/`](examples/neon-studio-drift) · README بالعربي أول. [كل التغييرات ←](CHANGELOG.md)
+**1.1.0:** صارت **بلقن** بمتجر [AI Creator Toolkit](https://github.com/amjadoff/ai-creator-toolkit): تثبّتها من claude.ai وتتحدّث لحالها · مثال حقيقي كامل بـ [`examples/`](examples/brody-dark-world) · README بالعربي أول. [كل التغييرات ←](CHANGELOG.md)
 
 ---
 
@@ -194,7 +194,7 @@ Or on claude.ai: Customize → Plugins → Add → Add marketplace → `amjadoff
 
 **Use:** in Claude Code or Cowork on your computer, paste a link or drop a file and say *"copy this style"*. The first run checks your computer (Node.js, ffmpeg, optional yt-dlp) and walks you through anything missing. Each video takes 15–30 minutes.
 
-**Real example:** [`examples/neon-studio-drift`](examples/neon-studio-drift) holds the style card and the 15-second example the skill made from one of my reels.
+**Real example:** [`examples/brody-dark-world`](examples/brody-dark-world) holds the style card and the 15-second example the skill made from one of my reels.
 
 **Other ways to install:** clone this repo and open Claude Code inside it, or copy `.claude/skills/copy-video-style` into `~/.claude/skills/`.
 

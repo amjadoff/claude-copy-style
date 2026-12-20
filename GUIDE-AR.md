@@ -1,4 +1,4 @@
-<p align="center"><img src=".github/assets/hero.png" alt="Copy Style: انسخ ستايل أي فيديو بيعجبك" width="100%"></p>
+<p align="center"><img src=".github/assets/hero.jpg" alt="Copy Style: انسخ ستايل أي فيديو بيعجبك" width="100%"></p>
 
 <div dir="rtl">
 
